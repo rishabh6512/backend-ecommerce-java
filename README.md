@@ -4,6 +4,9 @@
 Ecommerce Shopping API is an online e-commerce app which provides the facility for online shopping from any location.
 A backend API project for this website developed using Java and Spring Framework.
 
+# Status: 📶
+Work in Progress...🛠️
+
 # Technologies: ☕️  ⚛️
 
 - Java
@@ -41,6 +44,3 @@ Your app is ready to be deployed!
 
 # Approach: 🚶
 I am using React for frontend UI and Java Spring Boot for backend API with MVC Architecture.
-
-# Status: 📶
-Work in Progress...🛠️
